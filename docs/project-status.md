@@ -10,6 +10,7 @@
 
 ## 待推进
 
+- GitHub CI 的 Python 3.12 `mypy` 检查报告了四处缺少类型标注，涉及两份数据库迁移和健康检查路由。Windows 发布链检查随后跳过。[CI 记录](https://github.com/lanmaolanglang-ops/OfficeAgent/actions/runs/47602928694)
 - 完善 Windows 安装包签名与分发流程。
 - 改进复杂 PPT 排版和长表格续页，继续扩充已验证的模型提供者与配置模板。
 
